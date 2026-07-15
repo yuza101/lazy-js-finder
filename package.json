@@ -1,0 +1,22 @@
+{
+  "name": "lazy-js-finder",
+  "version": "0.1.0",
+  "description": "Find lazy-loaded JavaScript chunk URLs from webpack and rspack runtime files.",
+  "bin": {
+    "lazy-js-finder": "./bin/lazy-js-finder.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "webpack",
+    "rspack",
+    "chunks",
+    "javascript",
+    "recon"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
